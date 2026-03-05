@@ -1,0 +1,5 @@
+News.csv
+*.csv
+dataset/
+.venv
+__pycache__
